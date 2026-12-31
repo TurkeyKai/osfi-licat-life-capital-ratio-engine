@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "osfi-licat-life-capital-ratio-engine"
+version = "1.0.0"
+description = "Zero-dependency Canadian OSFI LICAT (Life Insurance Capital Adequacy Test) Core/Total Ratio & Base Solvency Buffer engine with local LM Studio brief"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Kai Teng"}]
+dependencies = []
+
+[project.scripts]
+osfi-licat-life-capital-ratio-engine = "osfi_licat.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
